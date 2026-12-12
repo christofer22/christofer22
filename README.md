@@ -20,6 +20,7 @@ Industrial Engineer specialized in <b>Data Analysis, Business Intelligence and O
 
 ## 🛠️ Tech Stack
 
+![n8n](https://img.shields.io/badge/n8n-Automation-orange)
 ![Python](https://img.shields.io/badge/Python-Data%20Analysis-blue)
 ![SQL](https://img.shields.io/badge/SQL-Database-green)
 ![PowerBI](https://img.shields.io/badge/PowerBI-Dashboard-yellow)
@@ -30,35 +31,35 @@ Industrial Engineer specialized in <b>Data Analysis, Business Intelligence and O
 
 ## 📊 Featured Projects
 
-### 📈 S&P 500 Market Analysis
-Exploratory data analysis of historical S&P 500 market data using Python.
+### 🤖 [AI Job Intelligence Workflow](https://github.com/christofer22/AI-Job-Intelligence-Workflow)
+End-to-end automation that collects LinkedIn job postings, scores each one against my CV with AI and generates tailored CVs for the best matches.
 
-Key tasks:
-- Data cleaning
-- Trend analysis
-- Data visualization
+- ~30 postings per run → 20 AI evaluations → up to 10 tailored CVs (average score ≥ 70)
+- Cut the time to prepare each application from 30–60 minutes to about 5
+- Results stored in PostgreSQL and tracked in a Power BI dashboard
 
-Tools: **Python, Pandas, Matplotlib**
-
----
-
-### ⛏️ Copper Price Time Series Analysis
-Time series analysis of copper prices to identify trends and potential forecasts.
-
-Tools:
-- Python
-- Power BI
-- Data visualization
+Tools: **n8n, OpenAI, Apify, PostgreSQL, SQL, Power BI**
 
 ---
 
-### 🍽️ Restaurant Market Analysis – Miami
-Market analysis project identifying restaurant competition and demand patterns.
+### ⛏️ [Copper Industry Analysis – Chile](https://github.com/christofer22/copper-industry-analysis)
+Power BI dashboard on Chile's copper industry, comparing state-owned and private production over time.
 
-Key insights:
-- Market opportunities
-- Consumer behavior analysis
-- Business insights
+Tools: **Power BI**
+
+---
+
+### 🍽️ [Restaurant Market Analysis – Miami](https://github.com/christofer22/restaurant-market-analysis)
+Power BI analysis of Miami's restaurant market to find which type of restaurant, and where, offers the best opportunity for a new business.
+
+Tools: **Power BI**
+
+---
+
+### 📈 [S&P 500 Market Analysis](https://github.com/christofer22/Proyecto-S-P500)
+Web scraping and exploratory analysis of 497 S&P 500 companies' performance across six time horizons, with an interactive Python dashboard.
+
+Tools: **Python, Selenium, Pandas, Panel**
 
 ---
 

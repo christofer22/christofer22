@@ -2,7 +2,7 @@
 <h3 align="center">Data & Business Analyst | Power BI • SQL • Python</h3>
 
 <p align="center">
-Industrial Engineer specialized in <b>Data Analysis, Business Intelligence and Operational Optimization</b>.
+Industrial Civil Engineer specialized in <b>Data Analysis, Business Intelligence and Operational Optimization</b>.
 </p>
 
 ---
@@ -10,7 +10,7 @@ Industrial Engineer specialized in <b>Data Analysis, Business Intelligence and O
 ## 🚀 About Me
 
 - 📊 Data Analyst focused on **business insights and operational efficiency**
-- 🧠 Background in **Industrial Engineering, Statistics and Business Intelligence**
+- 🧠 Background in **Industrial Civil Engineering, Statistics and Business Intelligence**
 - 🌱 Currently learning **Advanced Analytics & BI**
 - 📈 Passionate about **data-driven decision making**
 
